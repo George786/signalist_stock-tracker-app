@@ -8,6 +8,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import {useRouter} from "next/navigation";
 import {Button} from "@/components/ui/button";
 import {LogOut} from "lucide-react";
+import NavItems from "@/components/NavItems";
 
 const UserDropdown = () => {
     const router = useRouter();
@@ -57,7 +58,9 @@ const  user = {name: "John", email:"contact@skm.com"}
                         Logout
                     </DropdownMenuItem>
                 <DropdownMenuSeparator className="hidden sm:block bg-grey-600" />
-<nav></nav>
+<nav className="sm:hidden">
+    <NavItems />
+</nav>
             </DropdownMenuContent>
         </DropdownMenu>
     )
