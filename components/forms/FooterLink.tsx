@@ -1,3 +1,4 @@
+// Footerlink Logic
 import Link from "next/link";
 
 const FooterLink = ({ text, linkText, href }: FooterLinkProps) => {

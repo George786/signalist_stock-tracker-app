@@ -22,9 +22,9 @@ const SignIn = () => {
 
     const onSubmit = async (data: SignInFormData) => {
         try {
-
+            console.log("Sign in",data)
         } catch (e) {
-            console.error(e);
+            console.error(e)
 
         }
     }

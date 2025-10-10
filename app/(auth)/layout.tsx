@@ -1,9 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
-
 const Layout = async ({ children }: { children : React.ReactNode }) => {
-
 
     return (
         <main className="auth-layout">
